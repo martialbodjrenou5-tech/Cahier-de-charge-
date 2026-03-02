@@ -1,0 +1,308 @@
+
+
+CAHIER DES CHARGES
+
+1. Présentation du projet
+
+Nom du projet :
+Plateforme numérique de vente des produits agricoles dans les marchés publics du Nord-Bénin : cas de Natitingou
+
+Structure / Institution :
+Projet présenté dans le cadre du mémoire de Licence en Mathématiques et Informatique (MI) à l’UNSTIM – FAST Natitingou.
+
+Responsable du projet :
+Martial BODJRENOU
+Matricule : 11015STI22
+
+Date :
+2 mars 2026
+
+
+---
+
+2. Contexte et justification
+
+2.1 Contexte
+
+Dans les marchés publics du nord du Bénin, notamment à Natitingou, la commercialisation des produits agricoles se fait principalement de manière traditionnelle.
+
+Les producteurs et commerçants rencontrent plusieurs difficultés :
+
+• Manque de visibilité des produits au-delà du marché local
+
+• Difficulté d’écoulement rapide des récoltes
+
+• Fluctuation incontrôlée des prix
+
+• Absence d’informations en temps réel
+
+• Pertes de produits dues au manque de débouchés
+
+
+
+---
+
+2.2 Justification
+
+Face à ces difficultés, et compte tenu de la croissance du numérique au Bénin ainsi que de l’augmentation de l’usage des smartphones, il devient nécessaire de mettre en place une plateforme numérique permettant :
+
+• De connecter producteurs, commerçants et consommateurs
+
+• De moderniser les échanges commerciaux
+
+• D’améliorer les revenus des acteurs agricoles
+
+
+Ce projet vise donc à digitaliser la vente des produits agricoles dans les marchés publics de Natitingou.
+
+
+---
+
+3. Objectifs du projet
+
+3.1 Objectif général
+
+Mettre en place une plateforme numérique facilitant la vente et l’achat des produits agricoles dans les marchés publics de Natitingou.
+
+3.2 Objectifs spécifiques
+
+• Permettre aux producteurs de publier leurs produits en ligne
+
+• Permettre aux clients de consulter les prix en temps réel
+
+• Faciliter la prise de commande à distance
+
+• Réduire les pertes post-récolte
+
+• Améliorer la transparence des prix
+
+• Fournir des statistiques sur les ventes et les prix
+
+
+
+---
+
+4. Public cible / Utilisateurs
+
+4.1 Utilisateurs principaux
+
+• Producteurs agricoles
+
+• Commerçants des marchés publics
+
+• Consommateurs locaux
+
+
+4.2 Utilisateurs secondaires
+
+• Transporteurs
+
+• Restaurateurs
+
+• Grossistes
+
+• Coopératives agricoles
+
+
+4.3 Parties prenantes
+
+• Mairie de Natitingou
+
+• Associations de commerçants
+
+• Associations de producteurs
+
+• Ministère de l’Agriculture du Bénin
+
+• Opérateurs de téléphonie mobile
+
+
+
+---
+
+5. Description des besoins
+
+5.1 Besoins fonctionnels
+
+La plateforme devra :
+
+• Permettre l’inscription des utilisateurs (producteurs, clients, administrateurs)
+
+• Permettre la publication des produits (maïs, igname, tomate, riz, etc.)
+
+• Afficher les prix et les quantités disponibles
+
+• Permettre la commande en ligne
+
+• Intégrer un système de paiement mobile (Mobile Money)
+
+• Envoyer des notifications (SMS ou notifications applicatives)
+
+• Générer des statistiques de ventes
+
+
+
+---
+
+5.2 Besoins non fonctionnels
+
+- Sécurité
+
+• Protection des données des utilisateurs
+
+• Sécurisation des paiements
+
+
+- Performance
+
+• Temps de chargement rapide
+
+• Capacité à supporter plusieurs utilisateurs simultanés
+
+
+- Accessibilité:
+
+• Interface simple et intuitive
+
+• Disponible en français (et éventuellement en langues locales)
+
+• Compatible avec les smartphones Android
+
+
+-Compatibilité:
+
+• Application mobile
+
+• Version web
+
+• Intégration avec les services Mobile Money
+
+
+
+---
+
+6. Périmètre du projet
+
+-Inclus dans le projet
+
+• Développement de la plateforme (web et/ou mobile)
+
+• Système de gestion des comptes
+
+• Module de paiement
+
+• Base de données des produits
+
+• Tableau de bord administrateur
+
+
+-Non inclus dans le projet:
+
+•Livraison physique des produits
+
+• Production agricole
+
+•Gestion logistique avancée
+
+
+
+---
+
+7. Livrables attendus:
+
+• Cahier des charges validé
+
+• Maquette de la plateforme
+
+• Application fonctionnelle
+
+• Base de données opérationnelle
+
+• Rapport final du projet
+
+• Guide d’utilisation
+
+
+
+---
+
+8. Ressources nécessaires
+
+8.1 Ressources humaines
+
+• Chef de projet
+
+• Développeur web/mobile
+
+• Designer UI/UX
+
+• Responsable marketing digital
+
+
+8.2 Ressources matérielles
+
+• Ordinateurs
+
+• Connexion Internet
+
+• Serveur d’hébergement
+
+• Smartphones pour les tests
+
+
+8.3 Budget estimatif
+
+À estimer selon :
+
+• Développement
+
+• Hébergement
+
+• Maintenance
+
+• Communication
+
+
+Estimation indicative : 2 000 000 à 5 000 000 FCFA, selon l’ampleur du projet.
+
+
+---
+
+9. Planning prévisionnel
+
+Phase	           Description              	      Responsable	               Durée
+
+Analyse	        Étude des besoins	                Chef de projet	          2 semaines
+Conception	    Maquettes et architecture	        Équipe technique	        3 semaines
+Développement	  Programmation            	        Développeur	              6 semaines
+Tests	          Tests techniques et utilisateurs	Équipe projet	            2 semaines
+Déploiement	     Mise en production	              Équipe technique	        1 semaine
+
+
+Durée totale estimée : 3 à 4 mois
+
+
+---
+
+10. Critères de réussite du projet
+
+• Nombre d’utilisateurs inscrits
+
+• Nombre de produits publiés
+
+• Volume de transactions réalisées
+
+• Satisfaction des utilisateurs
+
+• Réduction des pertes agricoles
+
+
+
+---
+
+11. Validation
+
+Nom du validateur : CAPO-CHICHI Gilbert
+Fonction : Docteur en informatique
+Date : ………………………………
+Signature : ………………………………
